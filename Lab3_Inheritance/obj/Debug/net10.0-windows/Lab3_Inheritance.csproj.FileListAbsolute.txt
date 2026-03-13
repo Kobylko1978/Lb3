@@ -1,0 +1,16 @@
+C:\Users\Admin\Desktop\ООП\Lab3_Inheritance\Lab3_Inheritance\bin\Debug\net10.0-windows\Lab3_Inheritance.exe
+C:\Users\Admin\Desktop\ООП\Lab3_Inheritance\Lab3_Inheritance\bin\Debug\net10.0-windows\Lab3_Inheritance.deps.json
+C:\Users\Admin\Desktop\ООП\Lab3_Inheritance\Lab3_Inheritance\bin\Debug\net10.0-windows\Lab3_Inheritance.runtimeconfig.json
+C:\Users\Admin\Desktop\ООП\Lab3_Inheritance\Lab3_Inheritance\bin\Debug\net10.0-windows\Lab3_Inheritance.dll
+C:\Users\Admin\Desktop\ООП\Lab3_Inheritance\Lab3_Inheritance\bin\Debug\net10.0-windows\Lab3_Inheritance.pdb
+C:\Users\Admin\Desktop\ООП\Lab3_Inheritance\Lab3_Inheritance\obj\Debug\net10.0-windows\Lab3_Inheritance.Form1.resources
+C:\Users\Admin\Desktop\ООП\Lab3_Inheritance\Lab3_Inheritance\obj\Debug\net10.0-windows\Lab3_Inheritance.csproj.GenerateResource.cache
+C:\Users\Admin\Desktop\ООП\Lab3_Inheritance\Lab3_Inheritance\obj\Debug\net10.0-windows\Lab3_Inheritance.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Admin\Desktop\ООП\Lab3_Inheritance\Lab3_Inheritance\obj\Debug\net10.0-windows\Lab3_Inheritance.AssemblyInfoInputs.cache
+C:\Users\Admin\Desktop\ООП\Lab3_Inheritance\Lab3_Inheritance\obj\Debug\net10.0-windows\Lab3_Inheritance.AssemblyInfo.cs
+C:\Users\Admin\Desktop\ООП\Lab3_Inheritance\Lab3_Inheritance\obj\Debug\net10.0-windows\Lab3_Inheritance.csproj.CoreCompileInputs.cache
+C:\Users\Admin\Desktop\ООП\Lab3_Inheritance\Lab3_Inheritance\obj\Debug\net10.0-windows\Lab3_Inheritance.dll
+C:\Users\Admin\Desktop\ООП\Lab3_Inheritance\Lab3_Inheritance\obj\Debug\net10.0-windows\refint\Lab3_Inheritance.dll
+C:\Users\Admin\Desktop\ООП\Lab3_Inheritance\Lab3_Inheritance\obj\Debug\net10.0-windows\Lab3_Inheritance.pdb
+C:\Users\Admin\Desktop\ООП\Lab3_Inheritance\Lab3_Inheritance\obj\Debug\net10.0-windows\Lab3_Inheritance.genruntimeconfig.cache
+C:\Users\Admin\Desktop\ООП\Lab3_Inheritance\Lab3_Inheritance\obj\Debug\net10.0-windows\ref\Lab3_Inheritance.dll
